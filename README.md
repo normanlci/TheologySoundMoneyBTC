@@ -74,8 +74,7 @@ LCI has published on honest weights and measures, Austrian monetary theory, and 
 
 **Norman Horn** — Founder and President, Libertarian Christian Institute. PhD, chemical engineering (UT Austin); MA, theology.
 
-The Libertarian Christian Institute has published continuously since 2008 and as a 501(c)(3) since 2015 — 450+ podcast episodes and several books, with core content released under CC BY-SA 4.0. EIN 47-4498373.
-
+The Libertarian Christian Institute has published continuously since 2008 and as a 501(c)(3) since 2015 — over 1,000 published articles and podcast episodes, and several books, with core content released under CC BY-SA 4.0. EIN 47-4498373.
 - Website: https://libertarianchristians.com
 - Podcast: https://libertarianchristians.com/podcast/
 - *Faith Seeking Freedom*: https://faithseekingfreedom.com
