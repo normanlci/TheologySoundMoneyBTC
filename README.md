@@ -68,7 +68,7 @@ LICENSE        — CC BY-SA 4.0
 
 This formalizes an existing line of work rather than starting one.
 
-LCI has published on honest weights and measures, Austrian monetary theory, and its Christian intellectual roots for several years, and *Faith Seeking Freedom* (second edition, 2026) already contains substantial treatment of sound money. Existing material is collected in [`/research/prior-work.md`](research/prior-work.md).
+LCI has published on honest weights and measures, Austrian monetary theory, and its Christian intellectual roots for several years, and *Faith Seeking Freedom* (second edition, 2026) already contains substantial treatment of sound money.
 
 ## Who
 
